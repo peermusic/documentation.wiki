@@ -12,3 +12,6 @@
 - [Signalhub](https://github.com/mafintosh/signalhub)
 - [webrtc-swarm](https://github.com/mafintosh/webrtc-swarm)
 - [Webtorrent](https://github.com/feross/webtorrent)
+
+# Similar projects
+- [fastcast](https://github.com/fastcast/fastcast)
