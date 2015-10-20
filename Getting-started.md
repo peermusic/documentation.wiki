@@ -20,6 +20,7 @@
 - [Signalhub](https://github.com/mafintosh/signalhub)
 - [webrtc-swarm](https://github.com/mafintosh/webrtc-swarm)
 - [Webtorrent](https://github.com/feross/webtorrent)
+- [t7: virtual DOM templating](https://github.com/trueadm/t7)
 
 # Lists
 - [Awsome Network JS](https://github.com/Kikobeats/awesome-network-js)
