@@ -1,3 +1,11 @@
+1. [Courses](#courses)
+- [Howto](#howto)
+- [Lists](#lists)
+- [Similar projects](#similar-projects)
+- [Tools](#tools)
+
+***
+
 # Howto
 - [Browserify Handbook](https://github.com/substack/browserify-handbook)
 - [Stream Handbook](https://github.com/substack/stream-handbook)
@@ -12,6 +20,9 @@
 - [Signalhub](https://github.com/mafintosh/signalhub)
 - [webrtc-swarm](https://github.com/mafintosh/webrtc-swarm)
 - [Webtorrent](https://github.com/feross/webtorrent)
+
+# Lists
+- [Awsome Network JS](https://github.com/Kikobeats/awesome-network-js)
 
 # Similar projects
 - [fastcast](https://github.com/fastcast/fastcast)
