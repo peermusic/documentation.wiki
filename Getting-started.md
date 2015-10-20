@@ -2,6 +2,8 @@
 - [Browserify Handbook](https://github.com/substack/browserify-handbook)
 - [Stream Handbook](https://github.com/substack/stream-handbook)
 - ["finding modules"](http://substack.net/finding_modules)
+- [es6 features](https://github.com/lukehoban/es6features)
+- [es7 features](https://github.com/hemanth/es7-features)
 
 # Courses
 - [Learn to scrape the web](https://github.com/karissa/nutella-scrape)
