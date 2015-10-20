@@ -25,6 +25,7 @@
 - [fastbench: benchmark](https://github.com/mcollina/fastbench)
 - [airswarm: peer discovery](https://github.com/mafintosh/airswarm)
 - [torrent-stream: torrent content as stream](https://github.com/mafintosh/torrent-stream)
+- [level.js: IndexedDB wrapper](https://github.com/maxogden/level.js)
 
 # Lists
 - [Awsome Network JS](https://github.com/Kikobeats/awesome-network-js)
