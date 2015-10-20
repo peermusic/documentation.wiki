@@ -23,6 +23,7 @@
 - [t7: virtual DOM templating](https://github.com/trueadm/t7)
 - [grapnel: router](https://github.com/bytecipher/grapnel)
 - [fastbench: benchmark](https://github.com/mcollina/fastbench)
+- [airswarm: peer discovery](https://github.com/mafintosh/airswarm)
 
 # Lists
 - [Awsome Network JS](https://github.com/Kikobeats/awesome-network-js)
