@@ -8,6 +8,7 @@
 
 # Howto
 - [Browserify Handbook](https://github.com/substack/browserify-handbook)
+  - [harnessing streams](https://github.com/substack/lxjs-stream-examples/blob/master/slides.markdown)
 - [Stream Handbook](https://github.com/substack/stream-handbook)
 - ["finding modules"](http://substack.net/finding_modules)
 - [es6 features](https://github.com/lukehoban/es6features)
