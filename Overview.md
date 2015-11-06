@@ -1,1 +1,0 @@
-Now moved to the issue tracker under the [0 - Stories](https://github.com/peermusic/planning/labels/0%20-%20Stories) tag.
