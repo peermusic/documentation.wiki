@@ -32,6 +32,7 @@
 
 # Lists
 - [Awsome Network JS](https://github.com/Kikobeats/awesome-network-js)
+- [Essential JavaScript Links](https://github.com/ericelliott/essential-javascript-links)
 
 # Similar projects
 - [fastcast](https://github.com/fastcast/fastcast)
