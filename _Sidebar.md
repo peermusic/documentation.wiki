@@ -1,2 +1,0 @@
-- [Getting Started](https://github.com/peermusic/planning/wiki/Getting-started)
-- [Sprint planning](https://huboard.com/peermusic/planning)
